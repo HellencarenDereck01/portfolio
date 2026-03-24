@@ -1,27 +1,26 @@
 import { motion } from "framer-motion";
 
 const technicalSkills = [
-  { name: "Java", level: 80 },
-  { name: "Python", level: 75 },
-  { name: "C++", level: 65 },
-  { name: "SQL", level: 78 },
-  { name: "HTML & CSS", level: 90 },
-  { name: "WordPress / WooCommerce", level: 85 },
-  { name: "Power BI", level: 70 },
+  { name: "Python", level: 90 },
+  { name: "C++", level: 70 },
+  { name: "SQL", level: 70 },
+  { name: "HTML & CSS", level: 65 },
+  { name: "Power BI", level: 80 },
 ];
 
 const professionalSkills = [
-  "Analytical Problem Solving",
+  
+  "Data Analysis",
+  "Data Visualization",
+  "Data Preprocessing",
+  "Exploratory Data Analysis (EDA)",
+];
+
+const softskills = [
+   "Analytical Problem Solving",
   "Collaborative Teamwork",
   "Empathetic Communication",
   "Adaptive Mindset",
-];
-
-const additionalSkills = [
-  "Digital Marketing",
-  "Product Reviewing",
-  "Content Creation",
-  "Website Development",
 ];
 
 const SkillsSection = () => (
@@ -68,9 +67,9 @@ const SkillsSection = () => (
             ))}
           </div>
 
-          <h3 className="font-heading text-xl font-bold text-foreground mb-6">Additional Skills</h3>
+          <h3 className="font-heading text-xl font-bold text-foreground mb-6">Soft Skills</h3>
           <div className="flex flex-wrap gap-3">
-            {additionalSkills.map((s) => (
+            {softskills.map((s) => (
               <span key={s} className="px-4 py-2 bg-secondary/10 text-secondary rounded-full text-sm font-medium">
                 {s}
               </span>

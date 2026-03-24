@@ -1,22 +1,22 @@
 import { motion } from "framer-motion";
 import { CheckCircle2, Rocket, GraduationCap, Download, Eye } from "lucide-react";
-import profileImg from "@/assets/AboutPhoto.png";
+import profileImg from "@/assets/baby.jpeg";
 
 const highlights = [
   {
     icon: GraduationCap,
     title: "Lovely Professional University",
-    desc: "Bachelor of Technology – Computer Science Engineering | Full Stack Software Development | CGPA: 7.1 | Aug 2023 – Present | Punjab, India"
+    desc: "Bachelor of Technology – Computer Science Engineering | Data Science and Data Engineering | CGPA: 8.6 | Aug 2023 – Present | Punjab, India"
   },
   {
     icon: GraduationCap,
-    title: "St. Joseph Cathedral High School",
-    desc: "Intermediate | Division: 2.10 | July 2021 – May 2023 | Dar Es Salaam, Tanzania"
+    title: "Feza girls High School",
+    desc: "Intermediate | Division: 1.9 | July 2021 – May 2023 | Dar Es Salaam, Tanzania"
   },
   {
     icon: GraduationCap,
-    title: "Marian Boys Secondary School",
-    desc: "O-Level (Grade 10) | Division: 1.8 | Jan 2017 – Nov 2020 | Bagamoyo, Tanzania"
+    title: "Precious Blood Girls Secondary School",
+    desc: "O-Level (Grade 10) | Division: 1.7 | Jan 2017 – Nov 2020 | Arusha, Tanzania"
   }
 ];
 
@@ -59,14 +59,13 @@ const AboutSection = () => (
         </span>
 
         <h2 className="font-heading text-3xl sm:text-4xl font-bold text-foreground mt-2 mb-6">
-          Designing Solutions, Not Just Visuals
+         Making Data Simple, Insightful, and Impactful
         </h2>
 
         <p className="text-muted-foreground leading-relaxed mb-8">
-          Victor is a technology enthusiast and aspiring entrepreneur who enjoys building digital solutions
-          and creating online content. While studying Full Stack Software Development, he is also developing
-          skills in digital marketing and content creation. His long-term goal is to build his own successful
-          business ventures, including a future real estate company.
+          Hellen-caren Dereck is a data science student and aspiring professional with a strong interest in data analytics and visualization. She is currently pursuing Computer Science and Engineering at Lovely Professional University, developing skills in Python, SQL, and Power BI.
+
+          She is also the founder of Tubonge na Data, a platform focused on simplifying data science concepts and sharing knowledge with learners. Her goal is to use data to create meaningful impact and build solutions that support better decision-making.
         </p>
 
         {/* Highlights */}
@@ -90,7 +89,7 @@ const AboutSection = () => (
 
           {/* View CV */}
           <a
-            href="/Victor%20CV.pdf"
+            href="https://drive.google.com/file/d/1X-UUT8kiBxy01oqnJiOo7qje241Iwt7W/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 border border-secondary text-secondary px-6 py-3 rounded-lg font-semibold hover:bg-secondary hover:text-secondary-foreground transition"
@@ -100,14 +99,14 @@ const AboutSection = () => (
           </a>
 
           {/* Download CV */}
-          <a
+          {/* <a
             href="/Victor%20CV.pdf"
             download
             className="inline-flex items-center gap-2 bg-secondary text-secondary-foreground px-6 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity"
           >
             <Download size={18} />
             Download CV
-          </a>
+          </a> */}
 
         </div>
 

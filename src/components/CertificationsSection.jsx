@@ -4,29 +4,24 @@ import { useRef, useState } from "react";
 
 const certifications = [
   {
-    title: "The Science of Well-Being",
-    issuer: "Yale University",
-    description: "Completed a course exploring the psychology of happiness and life satisfaction.",
-    link: "https://www.coursera.org/account/accomplishments/verify/..." 
+    title: "Google Data Analytics Professional Certificate",
+    issuer: "Google",
+    description: "Completed a comprehensive data analytics program focused on data cleaning, data visualization, SQL, R programming, and real-world case studies to derive actionable insights.",
+    link: "https://www.coursera.org/account/accomplishments/professional-cert/RM38Y8QADBQM" 
   },
   {
-    title: "100 Days of Code: Python Pro Bootcamp",
-    issuer: "Udemy",
-    description: "Completed a 56.5-hour intensive Python program by Dr. Angela Yu.",
-    link: "https://www.udemy.com/certificate/UC-28912522-d549-4767-bba3-0e405e8f8a2f/"
+    title: "British Airways Data Science Job Simulation",
+    issuer: "Forage",
+    description: "Completed a hands-on data science simulation involving analysis of airline customer reviews. Applied natural language processing techniques such as tokenization, stopword removal, and sentiment classification to identify patterns in customer feedback and generate insights on customer satisfaction.",
+    link: "https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/tMjbs76F526fF5v3G/NjynCWzGSaWXQCxSX_tMjbs76F526fF5v3G_6jvDW69ixoDgz6ymR_1742639292578_completion_certificate.pdf"
   },
   {
-    title: "Database Management from Scratch - Part 1",
-    issuer: "Udemy",
-    description: "Learned fundamental database concepts including data organization, relational models, and basic database operations.",
-    link: "https://www.udemy.com/certificate/UC-4cf6bb74-792a-4965-84ad-7854bd5c23b8/"
-  },
-  {
-    title: "Introduction to Cybersecurity Tools & Cyberattacks",
-    issuer: "Coursera",
+    title: "Introduction to Cybersecurity Essentials",
+    issuer: "IBM",
     description: "Gained foundational knowledge of cybersecurity concepts, common cyber threats, and tools used to detect and prevent attacks.",
-    link: "https://www.coursera.org/account/accomplishments/verify/WT8CXGMJ9Y5C"
-  }
+    link: "https://www.coursera.org/account/accomplishments/verify/LCGFRKYTLPAQ"
+  },
+  
 ];
 
 const duplicatedCerts = [...certifications, ...certifications];

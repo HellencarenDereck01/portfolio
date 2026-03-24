@@ -1,16 +1,16 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { Mail, Phone, MapPin, Linkedin, Github, Youtube, Send } from "lucide-react";
+import { Mail, Phone, MapPin, Linkedin, Github, Instagram, Send } from "lucide-react";
 import { toast } from "sonner";
 import emailjs from "emailjs-com";
 
 const contactInfo = [
-  { icon: Mail, label: "vpsquare35@icloud.com", href: "mailto:vpsquare35@icloud.com" },
-  { icon: Phone, label: "+255 747 053 076", href: "tel:+255747053076" },
+  { icon: Mail, label: "hellenderick1@gmail.com", href: "mailto:hellenderick1@gmail.com" },
+  { icon: Phone, label: "+91 6239907251", href: "tel:+916239907251" },
   { icon: MapPin, label: "Tanzania", href: "#" },
-  { icon: Linkedin, label: "LinkedIn", href: "https://linkedin.com/in/victorpaul" },
-  { icon: Github, label: "GitHub", href: "https://github.com/capvictor01" },
-  { icon: Youtube, label: "YouTube", href: "https://youtube.com/@techgiants_tz" },
+  { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/hellencaren-dereck/" },
+  { icon: Github, label: "GitHub", href: "https://github.com/HellencarenDereck01" },
+  { icon: Instagram, label: "Instagram", href: "https://www.instagram.com/tubongenadata/" },
 ];
 
 const ContactSection = () => {

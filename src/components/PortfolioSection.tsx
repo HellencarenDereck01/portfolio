@@ -1,31 +1,31 @@
 import { motion } from "framer-motion";
 import { ExternalLink } from "lucide-react";
 
-import ecommerceImg from "@/assets/project-ecommerce.png";
-import artAssetImg from "@/assets/artnasset.png";
+import ecommerceImg from "@/assets/britishairways.png";
+import artAssetImg from "@/assets/stock.png";
 import powerbiImg from "@/assets/blinkit.png";
 
 const projects = [
 {
 img: ecommerceImg,
-title: "Female Clothing E-commerce Store",
-desc: "A fully developed online clothing store for women built using WordPress and WooCommerce with a user-friendly design.",
-tools: ["WordPress", "WooCommerce", "CSS"],
-link: "https://monicacakes.org/",
+title: "Airline Review Analysis",
+desc: "A web scraping and data analysis project that collects airline reviews from Skytrax, cleans the data, and presents insights through visualizations.",
+tools: ["Python", "BeautifulSoup", "Pandas", "PowerPoint"],
+link: "https://github.com/HellencarenDereck01/Sentiment-Analysis-BA",
 },
 {
   img: artAssetImg,
-  title: "Art & Asset Marketplace",
-  desc: "A web platform designed to help students buy and sell used products while also showcasing and selling creative artwork made by university students. The platform connects student sellers with buyers and provides a simple online marketplace for second-hand items and student art.",
-  tools: ["Web Development", "WordPress", "SEO", "Digital Marketing"],
-  link: "https://artnasset.in/"
+  title: "Stock Market Analysis (Google vs Amazon)",
+  desc: "A comparative analysis of Google and Amazon stock prices using time series techniques and technical indicators.",
+  tools: ["Python", "Pandas", "Matplotlib", "Seaborn"],
+  link: "https://github.com/HellencarenDereck01/Stock-analysis-comparison-between-Amazon-and-Google"
 },
 {
 img: powerbiImg,
 title: "Blinkit Power BI Dashboard",
 desc: "A dynamic Power BI dashboard analyzing Blinkit data and visualizing insights through interactive charts.",
 tools: ["Power BI", "Data Analysis", "SQL"],
-link: "https://github.com/capvictor01/Blinkit-Sales-Dashboard",
+link: "https://github.com/HellencarenDereck01/blinkit-sales-dashboard-powerbi",
 },
 ];
 
