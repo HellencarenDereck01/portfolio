@@ -1,4 +1,4 @@
-# Victor Paul Portfolio Website
+# Hellencaren Dereck Portfolio Website
 
 This repository contains the source code for my personal developer portfolio website. The portfolio showcases my projects, technical skills, certifications, and professional background as a Computer Science student specializing in Full Stack Software Development.
 
